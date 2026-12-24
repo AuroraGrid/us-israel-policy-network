@@ -1,0 +1,7 @@
+# Static research documentation and support
+
+This public source-audited research website is a static reference. The current nontruncated source tree contains root index.html, methodology and repository quality workflows but no application package/lock/requirements manifest. Application installation is not applicable; do not invent dependencies or executable service commands.
+
+Review local source in an authorized disposable checkout, offline, without automatically following external links or collecting personal data. The existing quality workflow uses Python 3.12 for repository syntax, HTML and local Markdown-link checks; its Node lockfile build branch is conditional and not applicable to this tree. A fresh offline parse of the exact root HTML passed, which proves syntax only, not full browser behavior, claim accuracy, rights or provenance.
+
+Read METHODOLOGY.md and distinguish verified facts, supported reporting, inference and unresolved claims. Preserve individual/institution-level evidence without collective attribution; sensitive allegations require dated sources, privacy review and correction procedures. Use the current canonical KAHRELUM owner reporting route and minimize evidence in any report. Do not publish restricted materials or customer/person-identifying records. Existing Vercel Git integration remains a deployment hold; no public source update or production change is authorized by this guide.
